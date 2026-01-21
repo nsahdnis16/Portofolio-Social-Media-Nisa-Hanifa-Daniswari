@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nisa Hanifa Daniswari | Portofolio Social Media</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f8f6f3;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #3f3d56;
+        --card: #ffffff;
+        --border: #e5e7eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 80px 24px;
+      }
+      header {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 120px;
+      }
+      h1 {
+        font-size: 46px;
+        margin-bottom: 12px;
+      }
+      h2 {
+        font-size: 18px;
+        color: var(--muted);
+        margin-bottom: 24px;
+        font-weight: 500;
+      }
+      p {
+        margin-bottom: 24px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 14px 28px;
+        border-radius: 999px;
+        border: 1px solid var(--accent);
+        font-weight: 500;
+        margin-right: 12px;
+      }
+      .btn.primary {
+        background: var(--accent);
+        color: white;
+      }
+      .hero-img {
+        height: 360px;
+        border-radius: 24px;
+        background: #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+      }
+      section {
+        margin-bottom: 120px;
+      }
+      section h3 {
+        font-size: 32px;
+        margin-bottom: 32px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 32px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px;
+      }
+      .portfolio-thumb {
+        height: 200px;
+        background: #e2e2e2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+        font-size: 14px;
+      }
+      .portfolio-desc {
+        padding: 20px;
+      }
+      .skills span {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        margin: 6px 6px 0 0;
+        font-size: 14px;
+      }
+      footer {
+        text-align: center;
+        padding-top: 80px;
+        border-top: 1px solid var(--border);
+      }
+      footer p {
+        color: var(--muted);
+      }
+      @media (max-width: 768px) {
+        header {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Nisa Hanifa Daniswari</h1>
+          <h2>Social Media & Digital Communication</h2>
+          <p>
+            Fresh Graduate Informatika dengan pengalaman di bidang social media,
+            konten digital, dan dokumentasi event. Terbiasa menyusun konten
+            edukatif dan kampanye berbasis insight audiens untuk meningkatkan
+            engagement.
+          </p>
+          <a href="#portfolio" class="btn primary">Lihat Portofolio</a>
+          <a href="#kontak" class="btn">Kontak</a>
+        </div>
+        <div class="hero-img">Foto Profil</div>
+      </header>
+
+      <section>
+        <h3>Tentang Saya</h3>
+        <p>
+          Saya memiliki latar belakang Informatika yang saya kombinasikan dengan
+          kemampuan komunikasi dan storytelling. Berpengalaman sebagai Social
+          Media Intern di BKKBN dan Content Creator Volunteer di SalingJaga
+          (Kitabisa), dengan fokus pada konten edukatif, dokumentasi event
+          nasional, dan peningkatan interaksi audiens.
+        </p>
+      </section>
+
+      <section>
+        <h3>Pengalaman</h3>
+        <div class="grid">
+          <div class="card">
+            <h4>Social Media Intern — BKKBN</h4>
+            <p><small>Des 2024 – Jan 2025</small></p>
+            <ul>
+              <li>Membuat dan mengelola konten Be Radio Indonesia</li>
+              <li>Dokumentasi siaran dan editing konten YouTube</li>
+              <li>Mendapatkan penilaian akhir <strong>Excellent</strong></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Volunteer Content Creator — SalingJaga</h4>
+            <p><small>Event Nasional</small></p>
+            <ul>
+              <li>Dokumentasi foto & video event Beyond The Game</li>
+              <li>Pembuatan konten real-time untuk media sosial</li>
+              <li>Kolaborasi dengan tim media dan partner nasional</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <h3>Portofolio Konten</h3>
+        <div class="grid">
+          <div class="card">
+            <div class="portfolio-thumb">Dokumentasi Event</div>
+            <div class="portfolio-desc">
+              <strong>Beyond The Game</strong><br />
+              Foto & Video Event Nasional
+            </div>
+          </div>
+          <div class="card">
+            <div class="portfolio-thumb">Konten Media Sosial</div>
+            <div class="portfolio-desc">
+              <strong>Be Radio Indonesia</strong><br />
+              Instagram Feed, Reels, YouTube
+            </div>
+          </div>
+          <div class="card">
+            <div class="portfolio-thumb">Kampanye Lingkungan</div>
+            <div class="portfolio-desc">
+              <strong>Bumisena Project</strong><br />
+              Campaign & Dokumentasi
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Highlight Pencapaian</h3>
+        <div class="grid">
+          <div class="card">
+            +50% peningkatan kepuasan audiens melalui pendekatan komunikasi
+            persuasif
+          </div>
+          <div class="card">
+            80.000+ views dalam 1 hari pada kampanye lingkungan
+          </div>
+          <div class="card">Konten event nasional dengan multi-stakeholder</div>
+        </div>
+      </section>
+
+      <section class="skills">
+        <h3>Keahlian</h3>
+        <span>Content Planning</span>
+        <span>Copywriting</span>
+        <span>Canva</span>
+        <span>Figma</span>
+        <span>Video Editing</span>
+        <span>Insight Media Sosial</span>
+        <span>Komunikasi</span>
+        <span>Kolaborasi Tim</span>
+      </section>
+
+      <footer id="kontak">
+        <h3>Hubungi Saya</h3>
+        <p>
+          📧 nhdaniswari16@gmail.com | 📞 0857 5927 2407<br />
+          LinkedIn | Portofolio
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
